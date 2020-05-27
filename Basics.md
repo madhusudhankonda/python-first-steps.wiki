@@ -22,7 +22,7 @@ name, assignment (=) and value:
 my_name = "Simon"
 print(my_name)
 ```
-### Reassigment
+### Re-assigment
 The variables can be re-assigned, as the example below shows:
 ```
 # Original value
@@ -35,8 +35,49 @@ print(my_name) # This will print John instead of Simon. The variable has been re
 ```
 ### Types
 
-Each of the value you assign to a variable represents a particular value - for example, "John" is a sequence of characters, 13 is a whole number, 3.14 is a decimal number, Is it Raining (true) is a boolean condition.
+Each of the values you assign to a variable represents a particular value - for example, "John" is a sequence of characters, 13 is a whole number, 3.14 is a decimal number, Is it Raining (true) is a boolean condition.
 
+The type of value a variable holds defines the datatype. The simple types are:
+|--|__
+str -> string data type 
+
+```
+# Simple Data types
+#string <- sequence of chars
+## str datatype
+first_name = "John"
+
+# int <- integer type
+age = 12
+
+# bool <- boolean - True or False
+is_it_sunny = True
+
+# float -> a decimal number type
+flour_for_cake_kilograms = 1.3
+
+# use builtin function "type" to find out the datatype
+print(type(age))
+print(type(is_it_sunny))
+print(type(first_name))
+print(type(flour_for_cake_kilograms))
+
+# We can also hold the type in another variable
+my_flour_for_cake_type = type(flour_for_cake_kilograms)
+print(my_flour_for_cake_type)
+
+
+# Exercises
+
+# Nando's sauce is very spicy, indeed. Represent this as a boolean variable and print the type!
+is_sauce_spicy = True
+
+## Create a variable named hobby with your hobby and print it. Print out type
+## Create a variable named age and print out the type of the variable
+## Create a variable with your hobby and print out the type of the variable
+## Create a variable with your friend's grade and print out the type of the variable
+
+```
 Python is a dynamically typed language. That means we can re-assign the values to the same variable, we can also change the _type_ of the variable too. But be careful, the types may be re-changed. Let's look at the example:
 
 ```

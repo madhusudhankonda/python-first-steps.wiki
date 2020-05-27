@@ -38,17 +38,16 @@ print(my_name) # This will print John instead of Simon. The variable has been re
 Each of the values you assign to a variable represents a particular value - for example, "John" is a sequence of characters, 13 is a whole number, 3.14 is a decimal number, Is it Raining (true) is a boolean condition.
 
 The type of value a variable holds defines the datatype. The simple types are:
-|Datatype|Repesented by|
-|-----|------|
-|String|str|
-|Integer|int|
-|Float|float|
-|Boolean|bool|
-str -> string data type 
 
+|Datatype|Repesented by|Notes|Examples
+|-----|------|-------|----------|
+|String|str|A sequence of characters| "John", "Simon", "13", "True"
+|Integer|int|Whole numbers|12, -333,19292
+|Float|float|Decimal numbers|1.2, 3.434, 3.455555
+|Boolean|bool|True or fals| is_it_sunny=True, is_tall=False
+
+Examples of datatypes:
 ```
-# Simple Data types
-#string <- sequence of chars
 ## str datatype
 first_name = "John"
 
@@ -60,29 +59,39 @@ is_it_sunny = True
 
 # float -> a decimal number type
 flour_for_cake_kilograms = 1.3
+```
+### Type builtin function
 
-# use builtin function "type" to find out the datatype
-print(type(age))
-print(type(is_it_sunny))
-print(type(first_name))
-print(type(flour_for_cake_kilograms))
-
-# We can also hold the type in another variable
-my_flour_for_cake_type = type(flour_for_cake_kilograms)
-print(my_flour_for_cake_type)
-
-
-# Exercises
-
-# Nando's sauce is very spicy, indeed. Represent this as a boolean variable and print the type!
-is_sauce_spicy = True
-
-## Create a variable named hobby with your hobby and print it. Print out type
-## Create a variable named age and print out the type of the variable
-## Create a variable with your hobby and print out the type of the variable
-## Create a variable with your friend's grade and print out the type of the variable
+To find out the type of a variable, use "type" function.
 
 ```
+# use builtin function "type" to find out the datatype
+print(type(age)) ## int type
+print(type(is_it_sunny)) # bool type
+print(type(first_name)) # str type
+print(type(flour_for_cake_kilograms)) # float type
+```
+We can also hold the type of a variable in another variable:
+
+```
+#my_flour_for_cake_type hold the type (not the value)
+my_flour_for_cake_type = type(flour_for_cake_kilograms)
+print(my_flour_for_cake_type)
+```
+
+### Exercises
+Try these simple exercises
+
+- Nando's sauce is very spicy, indeed. Represent this as a boolean variable and print the type!
+is_sauce_spicy = <here>
+print("..")
+
+- Create a variable named hobby with your hobby and print it. Print out the type
+- Create a variable named age and print out the type of the variable
+- Create a variable with your hobby and print out the type of the variable
+- Create a variable with your friend's grade and print out the type of the variable
+```
+
 Python is a dynamically typed language. That means we can re-assign the values to the same variable, we can also change the _type_ of the variable too. But be careful, the types may be re-changed. Let's look at the example:
 
 ```

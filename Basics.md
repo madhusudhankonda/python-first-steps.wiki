@@ -38,9 +38,12 @@ print(my_name) # This will print John instead of Simon. The variable has been re
 Each of the values you assign to a variable represents a particular value - for example, "John" is a sequence of characters, 13 is a whole number, 3.14 is a decimal number, Is it Raining (true) is a boolean condition.
 
 The type of value a variable holds defines the datatype. The simple types are:
-|Table|Column|
+|Datatype|Repesented by|
 |-----|------|
-
+|String|str|
+|Integer|int|
+|Float|float|
+|Boolean|bool|
 str -> string data type 
 
 ```

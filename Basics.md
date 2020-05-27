@@ -90,19 +90,25 @@ print("..")
 - Create a variable named age and print out the type of the variable
 - Create a variable with your hobby and print out the type of the variable
 - Create a variable with your friend's grade and print out the type of the variable
-```
 
-Python is a dynamically typed language. That means we can re-assign the values to the same variable, we can also change the _type_ of the variable too. But be careful, the types may be re-changed. Let's look at the example:
+Python is a dynamically typed language. That means we can re-assign the values to the same variable, we can also change the _type_ of the variable too. But be careful, the types may be re-changed. Let's look at an example:
 
 ```
 my_name = "Simon"
-print(type(name)) # This will 
+print(type(name)) # This will print str type
 
+# However this will change the type of the variable:
+my_name = True
+print(type(my_name)) # Prints boolean! 
 ```
-## Dynamically "typed" language!
-## Static typed language
-
-#naming convention
+## Variable Naming Conventions
+- All variables can be named with letters, numbers, and underscore. 
+-- my_name, age, mommas_golden_recipe
+- No variables can start with a number
+-- 1man_band is incorrect. one_man_band is correct. Or man_bad_1 (I know, it's stupid name :))
+- Use lowercased words. You can join more than one word with an underscore
+- The preferred way is to use a snake case (using underscore between two words). Camelcase is not preferred
+-- Eg: my_name, weight_of_planet_earth etc
 number_of_apples = 12
 first_name = "John"
 last_name = "William"

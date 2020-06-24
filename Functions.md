@@ -1,13 +1,13 @@
 # Overview
-# Simple Functions
+## Simple Functions
 
 
-# Calling the fn multiple times
+## Calling the fn multiple times
 
-# Multiple Arguments
+## Multiple Arguments
 
-# Default values
+## Default values
 
-# Keyword Arguments
+## Keyword Arguments
 
-# Functions with return values
+## Functions with return values
